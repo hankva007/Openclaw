@@ -127,6 +127,16 @@ export const en = {
     language: "Language",
     languageSelect: "Select Language",
   },
+
+  // Channels
+  channelConfig: {
+    saving: "Saving…",
+    save: "Save",
+    reload: "Reload",
+    loadingSchema: "Loading config schema…",
+    schemaUnavailable: "Schema unavailable. Use Raw.",
+    configUnavailable: "Channel config schema unavailable.",
+  },
 };
 
 export const zh = {
@@ -255,6 +265,154 @@ export const zh = {
     language: "语言",
     languageSelect: "选择语言",
   },
+
+  // Channels
+  channelConfig: {
+    saving: "保存中...",
+    save: "保存",
+    reload: "重载",
+    loadingSchema: "加载配置架构中...",
+    schemaUnavailable: "架构不可用。请使用Raw模式。",
+    configUnavailable: "频道配置架构不可用。",
+  },
+};
+
+export const pt = {
+  // Navigation
+  navigation: {
+    chat: "Chat",
+    overview: "Visão Geral",
+    channels: "Canais",
+    instances: "Instâncias",
+    sessions: "Sessões",
+    usage: "Uso",
+    cron: "Cron",
+    skills: "Skills",
+    nodes: "Nós",
+    agents: "Agentes",
+    config: "Config",
+    debug: "Debug",
+    logs: "Logs",
+
+    // Navigation Groups
+    chatGroup: "Chat",
+    controlGroup: "Controle",
+    agentGroup: "Agente",
+    settingsGroup: "Ajustes",
+
+    // Resources
+    resources: "Recursos",
+    docs: "Docs",
+    docsTitle: "Docs (nova aba)",
+  },
+
+  // Page titles and subtitles
+  pageTitles: {
+    agents: "Agentes",
+    overview: "Visão Geral",
+    channels: "Canais",
+    instances: "Instâncias",
+    sessions: "Sessões",
+    usage: "Uso",
+    cron: "Cron",
+    skills: "Skills",
+    nodes: "Nós",
+    chat: "Chat",
+    config: "Config",
+    debug: "Debug",
+    logs: "Logs",
+  },
+
+  pageSubtitles: {
+    agents: "Gerencie workspaces, ferramentas e identidades.",
+    overview: "Status do gateway e saúde rápida.",
+    channels: "Gerencie canais e configurações.",
+    instances: "Beacons de clientes e nós conectados.",
+    sessions: "Sessões ativas e padrões.",
+    usage: "",
+    cron: "Agende tarefas e execuções.",
+    skills: "Gerencie skills e chaves de API.",
+    nodes: "Dispositivos pareados e capacidades.",
+    chat: "Chat direto com o gateway.",
+    config: "Edite o openclaw.json com segurança.",
+    debug: "Snapshots, eventos e RPC manual.",
+    logs: "Logs do gateway em tempo real.",
+  },
+
+  // Topbar
+  topbar: {
+    expandSidebar: "Expandir menu",
+    collapseSidebar: "Recolher menu",
+    brandTitle: "OPENCLAW",
+    brandSubtitle: "Dashboard",
+    health: "Saúde",
+    offline: "Offline",
+    ok: "OK",
+  },
+
+  // Common UI elements
+  common: {
+    status: "Status",
+    loading: "Carregando...",
+    refresh: "Atualizar",
+    save: "Salvar",
+    cancel: "Cancelar",
+    yes: "Sim",
+    no: "Não",
+    apply: "Aplicar",
+    close: "Fechar",
+    error: "Erro",
+    clear: "Limpar",
+    search: "Buscar",
+    enabled: "Ativo",
+    disabled: "Inativo",
+    name: "Nome",
+    type: "Tipo",
+    actions: "Ações",
+    settings: "Config",
+    edit: "Editar",
+    delete: "Excluir",
+    add: "Adicionar",
+    remove: "Remover",
+    connect: "Conectar",
+    disconnect: "Desconectar",
+    connected: "Conectado",
+    disconnected: "Desconectado",
+  },
+
+  // Chat
+  chat: {
+    thinking: "Pensando",
+    send: "Enviar",
+    newSession: "Nova Sessão",
+    focusMode: "Foco",
+    showThinking: "Mostrar Raciocínio",
+    noMessages: "Sem mensagens. Comece uma conversa!",
+    attachment: "Anexo",
+    attachments: "Anexos",
+  },
+
+  // Settings
+  settings: {
+    theme: {
+      light: "Claro",
+      dark: "Escuro",
+      system: "Auto",
+      toggle: "Tema",
+    },
+    language: "Idioma",
+    languageSelect: "Idioma",
+  },
+
+  // Channels
+  channelConfig: {
+    saving: "Salvando...",
+    save: "Salvar",
+    reload: "Recarregar",
+    loadingSchema: "Carregando esquema...",
+    schemaUnavailable: "Esquema indisponível.",
+    configUnavailable: "Esquema de configuração indisponível.",
+  },
 };
 
 // Default to English
@@ -264,4 +422,5 @@ export const defaultLocale = "en";
 export const locales = {
   en,
   zh,
+  pt,
 };

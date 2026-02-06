@@ -155,13 +155,14 @@ export function renderApp(state: AppViewState) {
             @change=${(e: Event) => {
               const target = e.target as HTMLSelectElement;
               if (target.value) {
-                i18n.setLocale(target.value as "en" | "zh");
+                i18n.setLocale(target.value as "en" | "zh" | "pt");
               }
             }}
             .value=${i18n.getLocale()}
           >
             <option value="en">English</option>
             <option value="zh">中文</option>
+            <option value="pt">Português</option>
           </select>
           ${renderThemeToggle(state)}
         </div>
