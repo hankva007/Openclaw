@@ -1025,7 +1025,7 @@
               },
               {
                 "group": "Security",
-                "pages": ["security/formal-verification"]
+                "pages": ["security/guardian", "security/formal-verification"]
               },
               {
                 "group": "Web interfaces",
