@@ -1149,11 +1149,12 @@
               {
                 "group": "Environment and debugging",
                 "pages": [
-                  "environment",
-                  "debugging",
-                  "testing",
-                  "scripts",
-                  "reference/session-management-compaction"
+                "environment",
+                "debugging",
+                "testing",
+                "diagnostics/guardian-validation",
+                "scripts",
+                "reference/session-management-compaction"
                 ]
               }
             ]
